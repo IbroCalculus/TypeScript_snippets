@@ -1,3 +1,6 @@
+
+// JUST CHECK AND USE: _setup.ts
+
 /*
 ======== What is tsconfig.json? ========
 The tsconfig.json file is a configuration file used by the TypeScript compiler (tsc) to specify how your TypeScript project should be compiled. It allows you to control various aspects of the compilation process, such as which files to include, the output directory, and the behavior of type checking.

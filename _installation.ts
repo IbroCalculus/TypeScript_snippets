@@ -1,3 +1,6 @@
+
+// JUST CHECK AND USE: _setup.ts
+
 /*
 TypeScript can be installed in 2 ways:
     1. Globally on your machine
