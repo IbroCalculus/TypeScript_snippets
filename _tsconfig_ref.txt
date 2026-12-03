@@ -1,5 +1,5 @@
 
-// JUST CHECK AND USE: _setup.ts
+// JUST CHECK AND USE: _setup.ts instead of this.
 
 /*
 ======== What is tsconfig.json? ========
