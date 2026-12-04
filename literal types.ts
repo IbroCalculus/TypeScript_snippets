@@ -1,20 +1,40 @@
 
-// Similar to this is "Type aliases.ts"
+// NB: Literal Types, Type Aliases, Intersections and Union Types are related concepts in TypeScript. They can be used together to create more expressive and type-safe code. CHECK (literal types.ts, Type aliases.ts, Union types.ts)
 
-let itemStatus: "pending" | "paid" | "shipped" | "delivered";       
-// itemStatus can only be assigned one of the four string literal values: "pending", "paid", "shipped", "delivered".
+/* Literal Types allow you to specify the exact value of a variable. 
+A literal type restricts a variable to a specific value rather than allowing every value of a particular type.
 
+Example: if you want a variable to only accept the string "hello", you can define it as follows:
+  let greeting: "hello"; OR let greeting: "hello" = "hello";  // This variable can only be assigned the value "hello".
+
+  greeting = "hello"; // Valid
+  greeting = "hi";    // Error: Type '"hi"' is not assignable to type '"hello"'
+
+*/
+
+// Literal types using Union types   
+let itemStatus: "pending" | "paid" | "shipped" | "delivered";     
+itemStatus = "shipped";       // Valid
+itemStatus = "returned";      // Invalid
+
+
+// ------------------------ Example  ------------------------
+function makeRequest(method: "GET") {
+    console.log(method);
+}
+
+makeRequest("GET");       // Valid
+// makeRequest("POST");   // Error: Argument of type '"POST"' is not assignable to parameter of type '"GET"'.
 
 
 // ------------------------ Example 1 ------------------------
-type UserRole = "admin" | "editor" | "viewer";      // Type alias
+type UserRole = "admin" | "editor" | "viewer";      // This is Type alias
 function createUser(name: string, role: UserRole) {
   console.log(`${name} is a ${role}`);
 }
 
-createUser("John", "admin");
-createUser("Jane", "editor");
-createUser("Ibrahim", "superadmin");    // This won't work because "superadmin" is not a valid UserRole. It will throw a TypeScript error.
+createUser("John", "admin");            // Valid
+createUser("Ibrahim", "superadmin");    // Invalid because "superadmin" is not a valid UserRole.
 
 
 // ------------------------ Example 2 ------------------------
@@ -24,6 +44,7 @@ type UserX = {
   email: string;
   profilePhoto?: string;  // Optional property
 };
+
 
 const userx: UserX = {
   id: 1,

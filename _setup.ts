@@ -89,7 +89,7 @@ Or:     cmd > npm install -g typescript@latest                 (Install globally
 /*
 ================ Running TypeScript Code ==================
 
--To compile your TypeScript code, run the following command in your project directory:
+-To compile your TypeScript code (from Typescript to JavaScript), run the following command in your project directory:
 
     cmd > tsc OR npx tsc  
     
